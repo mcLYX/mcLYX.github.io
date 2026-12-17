@@ -1,0 +1,1 @@
+function e(e,t,n){return t&&e===2&&(n===`select`||n===`place-tap`||n===`place-touch`||n===`place-slide`)}export{e as t};

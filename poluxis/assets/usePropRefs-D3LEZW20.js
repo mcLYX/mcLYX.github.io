@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime-BLXQ4ufn.js";import{Rt as t}from"./vendor-BcwoZFxS.js";var n=e(t(),1);function r(e,t){let r=Object.keys(e),i=r.map(t=>e[t]);n.useEffect(()=>{for(let n of r)t[n].current=e[n]},i)}export{r as t};
